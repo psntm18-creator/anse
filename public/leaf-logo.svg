@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Logo hoja verde Antojos Selváticos</title>
+  <desc id="desc">Hoja verde estilizada</desc>
+  <defs>
+    <linearGradient id="leafGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <path d="M112 20C79 22 53 35 36 54c-18 20-24 43-19 66 25 2 47-6 64-24 18-19 31-47 31-76z" fill="url(#leafGradient)"/>
+  <path d="M26 103c12-18 26-32 43-44 15-11 30-18 44-24" fill="none" stroke="#14532d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M62 69c2 8 3 16 2 24" fill="none" stroke="#14532d" stroke-width="5" stroke-linecap="round"/>
+</svg>
